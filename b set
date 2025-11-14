@@ -1,0 +1,74 @@
+class Animal {
+    void eat() { 
+        System.out.println("Animal eats food."); 
+        
+    }
+}
+
+class Dog extends Animal {
+    void bark() { 
+        System.out.println("Dog barks.");
+        }
+}
+
+class Vehicle {
+    void start() { 
+        System.out.println("Vehicle starts."); }
+}
+
+class Car extends Vehicle {
+    void drive() { 
+        System.out.println("Car is driving.");
+        }
+}
+
+class SportsCar extends Car {
+    void turbo() {
+        System.out.println("SportsCar turbo mode activated!");
+        }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Single Inheritance ");
+        Dog dog = new Dog();
+        dog.eat();
+        dog.bark();
+
+        System.out.println();
+
+        System.out.println(" Multilevel Inheritance ");
+        SportsCar sc = new SportsCar();
+        sc.start();
+        sc.drive();
+        sc.turbo();
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
